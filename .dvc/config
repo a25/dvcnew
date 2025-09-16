@@ -1,4 +1,4 @@
 [core]
     remote = storage
 ['remote "storage"']
-    url = gdrive://1oG3av9_nrNdM25X-SG3pZvts6sHjF_Jn
+    url = s3://dvctest2
